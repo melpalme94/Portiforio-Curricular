@@ -1,0 +1,9 @@
+{
+  "menu": [
+    { "nome": "Contato", "link": "#contato" },
+    { "nome": "Skills", "link": "#skills" },
+    { "nome": "Idiomas", "link": "#idiomas" },
+    { "nome": "Portfólio", "link": "#portfolio" },
+    { "nome": "Experiência", "link": "#experiencia" }
+  ]
+}

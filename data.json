@@ -1,0 +1,17 @@
+{
+  "nome": "Ivan De Mello Palmegiano",
+  "cargo": "Desenvolvedor Web",
+  "localizacao": "São Paulo - SP",
+  "telefone": "(11) 98920-3947",
+  "email": "ivan_palmegiano@outlook.com",
+  "skills": ["JavaScript", "Node.js", "HTML", "SQL", "CSS", "Python", "Power Bi"],
+  "idiomas": ["Português (Nativo)", "Inglês (Básico)"],
+  "portfolio": [
+    { "nome": "GitHub", "link": "https://github.com/" },
+    { "nome": "LinkedIn", "link": "https://linkedin.com/" }
+  ],
+  "experiencia": [
+    { "empresa": "Autônomo", "cargo": "Área administrativa", "periodo": "2015 - Atual" },
+    { "empresa": "Casas Pernambucanas", "cargo": "Auxiliar de Produtos Financeiros", "periodo": "2013 - 2014" }
+  ]
+}
